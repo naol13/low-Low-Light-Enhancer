@@ -9,6 +9,20 @@ A local web app that enhances low-light photos with two MIRNet checkpoints and l
 - View image dimensions, format, file size, output sizes, and inference times.
 - Download either enhanced result.
 
+## Screenshots
+
+### Fine-tuned MIRNet output
+
+![Fine-tuned MIRNet enhancement and image processing details](screenshots/finetuned-result.png)
+
+### Original MIRNet output
+
+![Original MIRNet enhancement and image processing details](screenshots/original-result.png)
+
+### Side-by-side model comparison
+
+![Side-by-side comparison of original and fine-tuned MIRNet](screenshots/side-by-side.png)
+
 ## Requirements
 
 - Python 3.11
